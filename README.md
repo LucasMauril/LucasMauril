@@ -79,4 +79,3 @@ Right now I'm learning Rust and reading about software architecture, distributed
 <p align="center">
   <sub>I'm open to working on software projects with other people. If you have one in mind, send me an email.</sub>
 </p>
-#
